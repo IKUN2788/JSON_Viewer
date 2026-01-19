@@ -1,3 +1,5 @@
+<img width="804" height="655" alt="image" src="https://github.com/user-attachments/assets/c211ca22-c3ec-4bbc-9859-b9dcb08cc7f6" />
+
 # 用 PyQt5 打造一个「JSON 快速查看器」
 
 最近写了一个小工具：只要拖入或打开一个 JSON 文件，输入 KEY，就能快速查看对应的值。本文以 `d:\测试\Github项目\59-JOSN快速查看器\main.py` 为例，完整拆解这个 PyQt5 小工具的实现思路和关键代码。
